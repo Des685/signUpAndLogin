@@ -1,0 +1,66 @@
+body{
+            background-color: rgb(255, 255, 255);
+        }
+
+        .container{
+            width: 400px;
+            margin: 100px auto;
+            background-color: #000000;
+            padding: 30px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.948);
+            border-radius:10px;
+        }
+
+        h1{
+            text-align: center;
+            margin-bottom:30px;
+            color:white;
+            font-family:'Nunito',sans-serif,
+        }
+
+        .form-group{
+            margin-bottom:20px;
+            font-family: 'Nunito',sans-serif;
+        }
+
+        label{
+            display:block;
+            margin-bottom: 5px;
+            color:white;
+        }
+
+        .form-control{
+            width: 300px;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .submit-btn{
+            width:150px;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            background-color:blue;
+            font-size: 16px;
+            color: white;
+            display: block;
+            margin: 0 auto;
+            cursor: pointer;
+
+        }
+
+        .submit-btn:hover{
+            background-color: darkblue;
+        }
+
+        nav a{
+            display: flex;
+            justify-content:center;
+            color:white;
+            text-decoration: none;
+            margin-top: 20px;
+        }
+        nav a:hover{
+            text-decoration: underline;
+        }
